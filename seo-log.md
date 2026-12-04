@@ -23,3 +23,5 @@
 | 2026-11-10 | Unfiltered GSC (21 Oct–8 Nov): 6 clicks, 72 impr. India 5 clicks; UK 49 impr (pos ~82); US 9 impr. Desk page = 54 impr | Data | Saved seo-data/2026-11/gsc-2026-11-10.xlsx |
 | 2026-11-10 | Zoho Desk: title/meta now target "Zoho Desk consultants" + IT help desk; Service schema description synced | Top query (50 impr) at pos ~80 | On branch seo/2026-11-10 |
 | 2026-11-10 | Zoho Desk: FAQ "Can Zoho Desk be used as an IT help desk?" (visible + FAQPage) | Matches 2nd query "zoho it help desk consultants" | On branch seo/2026-11-10 |
+| 2026-12-04 | Zoho Health Check retired: page now redirects to services.html (noindex, canonical to services); removed from sitemap, llms.txt, links, FAQs (visible + JSON-LD kept identical) | Offer discontinued | On draft |
+| 2026-12-04 | VEERA (Zia Agents sales chat) script added before </body> on all pages | Lead capture via AI chat | On draft |
