@@ -25,3 +25,4 @@
 | 2026-11-10 | Zoho Desk: FAQ "Can Zoho Desk be used as an IT help desk?" (visible + FAQPage) | Matches 2nd query "zoho it help desk consultants" | On branch seo/2026-11-10 |
 | 2026-12-04 | Zoho Health Check retired: page now redirects to services.html (noindex, canonical to services); removed from sitemap, llms.txt, links, FAQs (visible + JSON-LD kept identical) | Offer discontinued | On draft |
 | 2026-12-04 | VEERA (Zia Agents sales chat) script added before </body> on all pages | Lead capture via AI chat | On draft |
+| 2026-12-09 | Phone/WhatsApp changed to official number +91 90765 33853 on all pages, footer, Contact page, ProfessionalService telephone in JSON-LD, Contact meta/OG description | Business number replaces personal number | Live |
